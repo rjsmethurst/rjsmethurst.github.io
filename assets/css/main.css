@@ -1766,3 +1766,15 @@ input, select, textarea {
 				}
 
 	}
+
+/* Side images: use margins so the image overlay doesn't extend past the image */
+
+	.image.left {
+		padding: 0;
+		margin: 0 1.5em 1em 0;
+	}
+
+	.image.right {
+		padding: 0;
+		margin: 0 0 1em 1.5em;
+	}
